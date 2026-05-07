@@ -1,0 +1,51 @@
+@model Academico.Models.Aluno
+
+<div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+<div class="row g-3">
+    <div class="col-md-6">
+        <label asp-for="Nome" class="form-label"></label>
+        <input asp-for="Nome" class="form-control" />
+        <span asp-validation-for="Nome" class="text-danger"></span>
+    </div>
+    <div class="col-md-6">
+        <label asp-for="Matricula" class="form-label"></label>
+        <input asp-for="Matricula" class="form-control" />
+        <span asp-validation-for="Matricula" class="text-danger"></span>
+    </div>
+    <div class="col-md-6">
+        <label asp-for="Email" class="form-label"></label>
+        <input asp-for="Email" class="form-control" />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+    <div class="col-md-6">
+        <label asp-for="Telefone" class="form-label"></label>
+        <input asp-for="Telefone" class="form-control" placeholder="(24) 99999-9999" />
+        <span asp-validation-for="Telefone" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="Cep" class="form-label"></label>
+        <input asp-for="Cep" class="form-control" placeholder="00000-000" />
+        <span asp-validation-for="Cep" class="text-danger"></span>
+    </div>
+    <div class="col-md-8">
+        <label asp-for="Endereco" class="form-label"></label>
+        <input asp-for="Endereco" class="form-control" />
+        <span asp-validation-for="Endereco" class="text-danger"></span>
+    </div>
+    <div class="col-md-6">
+        <label asp-for="Complemento" class="form-label"></label>
+        <input asp-for="Complemento" class="form-control" />
+        <span asp-validation-for="Complemento" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="Cidade" class="form-label"></label>
+        <input asp-for="Cidade" class="form-control" />
+        <span asp-validation-for="Cidade" class="text-danger"></span>
+    </div>
+    <div class="col-md-2">
+        <label asp-for="Estado" class="form-label"></label>
+        <input asp-for="Estado" class="form-control text-uppercase" maxlength="2" />
+        <span asp-validation-for="Estado" class="text-danger"></span>
+    </div>
+</div>

@@ -1,0 +1,18 @@
+@model Academico.Models.Aluno
+@{
+    ViewData["Title"] = "Novo aluno";
+}
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <h1 class="h4 mb-4">Cadastrar aluno</h1>
+
+        <form asp-action="Create" method="post">
+            <partial name="_Form" model="Model" />
+            <div class="mt-4 d-flex gap-2">
+                <button type="submit" class="btn btn-primary">Salvar</button>
+                <a asp-action="Index" class="btn btn-secondary">Voltar</a>
+            </div>
+        </form>
+    </div>
+</div>
